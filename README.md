@@ -68,7 +68,7 @@ Tambahkan pada file HTML:
 
 Edit style_eksternal.css:
 
-![Screenshot Step 1](langkah5_.png)  
+![Screenshot Step 1](langkah5.png)  
 
 
 📸 Screenshot hasil ID & Class Selector
