@@ -48,12 +48,12 @@ Tambahkan pada elemen <p>:
 
 Buat file baru style_eksternal.css:
 
-![Screenshot Step 1](langkah4.png)  
+![Screenshot Step 1](langkah4_.png)  
 
 
 Tambahkan pada file HTML:
 
-![Screenshot Step 1](langkah4_.png)  
+![Screenshot Step 1](langkah4.png)  
 
 
 
