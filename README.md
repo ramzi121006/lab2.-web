@@ -21,7 +21,7 @@ Buat file baru lab2_css_dasar.html dengan struktur dasar HTML.
 
 Tambahkan CSS pada bagian <head>:
 
-![Screenshot Step 1](langkah2.png)  
+![Screenshot Step 1](langkkah2.png)  
 
 
 
